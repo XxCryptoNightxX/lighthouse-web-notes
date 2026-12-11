@@ -1,5 +1,8 @@
 [<img alt="" class="d-inline-block align-top animated rollIn" src="http://graphicl.ca/blog/wp-content/uploads/2018/07/logoglsmall.svg" width="100px" height="100px">](http://graphicl.ca/)
 # Guillaume's Notes
+
+![Markdown](https://img.shields.io/badge/Markdown-375168?style=flat-square&logo=markdown&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-725900?style=flat-square&logo=javascript&logoColor=white)
+
 ## Summary 
 
 This repository contains all of the notes taken by [Guillaume](https://github.com/XxCryptoNightxX) for the Lighthouse Labs Web Development Bootcamp.
