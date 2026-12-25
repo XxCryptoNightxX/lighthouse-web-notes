@@ -7,14 +7,11 @@
 
 This repository contains all of the notes taken by [Guillaume](https://github.com/XxCryptoNightxX) for the Lighthouse Labs Web Development Bootcamp.
 
-# This is an H1 header (largest)
-## This is an H2 header 
-### This is an H3 header 
-#### This is an H4 header 
-##### This is an H5 header 
-###### This is an H6 header (smallest)
-* [Week 1](/Week_1)
-  * [Day 1](/Week_1/Day_1)
-  1. Item One 
-  2. Item Two
-  3. Item Three
+## Week 1 index
+
+| Day | Notes and exercises |
+| --- | --- |
+| [Day 1](Week_1/Day_1/) | [Lunch decision tips](Week_1/Day_1/What_Should_I_Do_for_Lunch_Tips.md) and the accompanying [JavaScript exercise](Week_1/Day_1/lunch.js). |
+| [Day 2](Week_1/Day_2/) | [CSS selector reference](Week_1/Day_2/css_seclector_cheatsheet.txt), [average exercise](Week_1/Day_2/d2-focal/average.js), [reverse exercise](Week_1/Day_2/d2-focal/reverse.js), and an [HTML exercise](Week_1/Day_2/index.html). |
+
+Links open the checked-in source and notes. Filenames retain their original spelling so existing links continue to work. Start with the day folders to explore the original coursework context.
